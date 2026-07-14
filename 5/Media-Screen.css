@@ -1,0 +1,161 @@
+.xs-w-20{
+    width: 20%;
+}
+
+.xs-w-25{
+    width: 25%;
+}
+
+.xs-w-33{
+    width: 33.33%;
+}
+
+.xs-w-50{
+    width: 50%;
+}
+
+.xs-w-75{
+    width: 75%;
+}
+
+.xs-w-10{
+    width: 100%;
+}
+
+
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+
+.xs-w-25{
+    width: 25%;
+}
+
+.xs-w-33{
+    width: 33.33%;
+}
+
+.xs-w-50{
+    width: 50%;
+}
+
+.xs-w-75{
+    width: 75%;
+}
+
+.xs-w-10{
+    width: 100%;
+}
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+
+.s-w-20{
+    width: 20%;
+}
+
+.s-w-25{
+    width: 25%;
+}
+
+.s-w-33{
+    width: 33.33%;
+}
+
+.s-w-50{
+    width: 50%;
+}
+
+.s-w-75{
+    width: 75%;
+}
+
+.s-w-10{
+    width: 100%;
+}
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+
+.md-w-20{
+    width: 20%;
+}
+
+.md-w-25{
+    width: 25%;
+}
+
+.md-w-33{
+    width: 33.33%;
+}
+
+.md-w-50{
+    width: 50%;
+}
+
+.md-w-75{
+    width: 75%;
+}
+
+.md-w-10{
+    width: 100%;
+}
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+
+.lg-w-20{
+    width: 20%;
+}
+
+.lg-w-25{
+    width: 25%;
+}
+
+.lg-w-33{
+    width: 33.33%;
+}
+
+.lg-w-50{
+    width: 50%;
+}
+
+.lg-w-75{
+    width: 75%;
+}
+
+.lg-w-10{
+    width: 100%;
+}
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+
+.xl-w-20{
+    width: 20%;
+}
+
+.xl-w-25{
+    width: 25%;
+}
+
+.xl-w-33{
+    width: 33.33%;
+}
+
+.xl-w-50{
+    width: 50%;
+}
+
+.xl-w-75{
+    width: 75%;
+}
+
+.xl-w-10{
+    width: 100%;
+}
+}

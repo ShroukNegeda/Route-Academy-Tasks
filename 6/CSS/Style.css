@@ -1,0 +1,575 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+div.container{
+  display: grid;
+  text-align: center;
+  gap: 0;
+  row-gap: 0;
+  grid-template-rows: auto auto auto auto;
+  grid-template-columns: repeat(3 ,2fr) 1fr;
+  grid-template-areas: "header1 header1 header2 header2"
+                       "brand download download icloud"
+                       "games bestchoice bestchoice icloud"
+                       "connect popular display display";
+align-items: stretch;
+}
+
+
+/* First Box */
+
+
+.header1{
+  width: 650px;
+  grid-area: header1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 5px;
+  background: white;
+  border-radius: 12px;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1;
+  align-items: flex-start;
+  text-align: left;
+  margin: 50px;
+  line-height: 2;
+}
+
+.hero-left h4 {
+  font-size: 12px;
+  font-weight: 700;
+  color: RGB(159, 163, 167);
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 3px;
+}
+
+.hero-left h2 {
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  color: RGB(51, 51, 51);
+  line-height: 1.4;
+}
+
+.hero-left p {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  color: RGB(159, 163, 167);
+}
+
+.hero-phone {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-phone img {
+  max-width: 250px;
+  height: auto;
+}
+
+
+/* Second Box */
+
+
+.header2{
+  grid-area: header2;
+  width: auto;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.hero-right h5 {
+  font-size: 12px;
+  font-weight: 700;
+  color: RGB(159, 163, 167);
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  margin-top: 50px;
+}
+
+.hero-right h1 {
+  font-size: 48px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  color: RGB(51, 51, 51);
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.hero-right a {
+  font-size: 14px;
+  font-weight: 400;
+  color: RGB(39, 185, 194);
+  font-family: "Open Sans", sans-serif;
+  text-decoration: underline solid rgb(39, 185, 194);
+}
+
+
+/* Third Box */
+
+
+.brand{
+  grid-area: brand;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.feature-orange {
+  background: RGB(240, 86, 56);
+  color: RGB(255, 251, 251);
+  height: 400px;
+  width: 330px;
+}
+
+.feature-orange img {
+  width: 100%;
+}
+
+.feature-orange h2{
+  font-size: 22px;
+  font-weight: 700;
+  color: RGB(255, 251, 251);
+  font-family: "Arvo", serif;
+}
+
+.feature-orange a {
+  color: RGB(255, 200, 10);
+  text-decoration: none solid rgb(255, 200, 10);
+  font-weight: 700;
+  font-size: 12px;
+  font-family: "Open Sans", sans-serif;
+}
+
+
+/* Fourth Box */
+
+
+.download {
+  grid-area: download;
+}
+
+.feature-white {
+  background: #fff;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 30px;
+  padding: 30px 40px;
+  text-align: left;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 30px; 
+  flex-direction: row;
+}
+
+.feature-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: flex-start;
+  gap: 15px;
+  width: 100%;      
+  height: 100%;
+  max-width: none;
+  padding: 20px;
+}
+
+.feature-white h4 {
+  color: rgb(159, 163, 167);
+  font-size: 12px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 1px;
+  margin-top: 30px;
+}
+
+.feature-white h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: rgb(51, 51, 51);
+  font-family: "Arvo", serif;
+  letter-spacing: 1px;
+}
+
+.feature-white img {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+}
+
+.feature-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.feature-white p {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(159, 163, 167);
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+}
+
+.feature-white a {
+  color: rgb(39, 185, 194);
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  text-decoration: none solid rgb(159, 163, 167);
+}
+
+
+/* Fifth Box */
+
+
+.icloud{
+  grid-area: icloud;
+  background: RGB(143, 118, 188);
+  color: white;
+  width: 300px;
+  position: relative;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.icloud::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 350px;
+  height: 350px;
+  background-color: RGB(129, 102, 176);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.feature-purple {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.popular-badge {
+  position: absolute;
+  top: -10px;
+  right: 80px;
+  background: RGBA(255, 255, 255, 0.08);
+  color: white;
+  padding: 5px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 10px;
+  text-transform: none;
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+  letter-spacing: 2px;
+  margin-top: 50px;
+  margin-right: 20px;
+}
+
+.feature-purple img {
+  width: 200px;
+  height: auto;
+  margin-top: 100px;
+  margin-left: 50px;
+}
+
+.feature-purple h3 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  color: RGB(255, 255, 255);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.feature-purple h1{
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "Arvo", serif;
+  color: RGB(255, 255, 255);
+  margin-top: 30px;
+}
+
+.feature-purple p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: RGB(255, 255, 255);
+  font-family: "Open Sans", sans-serif;
+  margin-bottom: 10px;
+  margin: 20px;
+}
+
+.learn-more-btn {
+  background-color: RGB(255, 200, 10);
+  color: black;
+  padding: 10px 20px;
+  border-radius: 60px;
+  text-decoration: none solid rgb(0, 0, 0);
+  font-weight: 700;
+  font-size: 12px;
+  font-family: "Open Sans", sans-serif;
+  letter-spacing: 2px;
+  width: 200px;
+  text-align: center;
+  margin-left: 55px;
+}
+
+
+/* Sixth Box */
+
+
+.games {
+  grid-area: games;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.feature-white1 {
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+  flex-grow: 1;
+}
+
+.feature-white1 img {
+  width: 250px;
+  height: auto;
+}
+
+.feature-white1 h3{
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  color: RGB(51, 51, 51);
+}
+
+.feature-white1 a {
+  text-decoration: none solid rgb(39, 185, 194);
+  color: RGB(39, 185, 194);
+  font-weight: 700;
+  font-size: 12px;
+  font-family: "Open Sans", sans-serif;
+}
+
+
+/* Seventh Box */
+
+
+.bestchoice {
+  grid-area: bestchoice;
+  background-color: RGB(147, 182, 183);
+  padding: 60px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.bestchoice h3 {
+  top: 0px;
+  left: 20px;
+  font-size: 8px;
+  font-weight: 700;
+  font-family: "Open Sans", sans-serif;
+  color: white;
+  background-color: RGB(250, 104, 79);
+  padding: 5px 10px;
+  border-radius: 7px;
+  letter-spacing: 2px;
+  position: absolute;
+  margin-top: -40px;
+}
+
+.bestchoice h1 {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Arvo", serif;
+  color: RGB(255, 255, 255);
+  margin-top: -30px;
+}
+
+.bestchoice img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+  margin-right: 110px;
+  margin-bottom: 0;
+  display: block;
+}
+
+
+/* Eighth Box */
+
+
+.connect{
+  grid-area: connect;
+}
+
+.feature-blue {
+  background: RGB(56, 213, 244);
+  color: white;
+  padding: 40px;
+  text-align: center;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-blue::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 250px;
+  background-color: RGB(53, 207, 237);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.feature-blue img {
+  width: 50px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.feature-blue h3 {
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Ninth Box */
+
+
+.popular{
+  grid-area: popular;
+}
+
+.feature-white2 {
+  background: #fff;
+  color: #333;
+  padding: 40px;
+  text-align: center;
+  height: 100%;
+}
+
+.feature-white2 .badge {
+  background: RGB(123, 196, 36);
+  font-size: 8px;
+  font-weight: 700;
+  font-family: "Open Sans", sans-serif;
+  color: white;
+  letter-spacing: 2px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.feature-white2 h3 {
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  color: RGB(51, 51, 51);
+  margin-top: 10px;
+}
+
+
+/* Tenth Box */
+
+
+.display{
+  grid-area: display;
+}
+
+.feature-black {
+  background: RGB(44, 44, 44);
+  color: white;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.feature-black img {
+  margin: 0;
+  width: 25%;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+  align-self: flex-start;
+  
+}
+
+.feature-black h3 {
+  font-size: 22px;
+  font-weight: 400;
+  font-family: "Arvo", serif;
+  line-height: 1.6;
+  text-align: left;
+  margin-top: 0;
+}
+
+
+/* Media Quere */
+
+
+@media screen and (max-width:900px) {
+    div.container{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "header1 header1"
+                             "header2 header2"
+                             "brand games"
+                             "download download"
+                             "connect icloud"
+                             "bestchoice icloud"
+                             "popular popular"
+                             "display display";
+    }
+}

@@ -1,0 +1,35 @@
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.line {
+  width: 80px;
+  height: 4px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+.icon {
+  font-size: 24px;
+  color: white;
+}
+
+.portfolio .divider .line {
+  background-color: #2c3e50 !important;
+}
+
+.portfolio .divider .icon {
+  color: #2c3e50 !important;
+}
+
+.contact-section .divider .line{
+  color: #2c3e50 !important;
+  background-color: #2c3e50 !important;
+}
+
+.contact-section .divider .icon {
+  color: #2c3e50 !important;
+}

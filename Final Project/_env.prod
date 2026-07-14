@@ -1,0 +1,2 @@
+api = "https://ecommerce.routemisr.com/api/prod/auth/signin"
+NEXTAUTH_URL="https://localhost:3000/"

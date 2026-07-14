@@ -1,0 +1,102 @@
+<html>
+
+<head>
+
+    <title>Form</title>
+    <body>
+        <form action="./Register.php" method="get">
+            <fieldset style="background-color: lightskyblue;">
+                <legend style="background-color:blue; color: aliceblue;">
+                    <h1>
+                    <b>Personal Data</b>
+                    </h1>
+                </legend>
+                <br>
+                <br>
+                <fieldset style="background-color: lightpink;">
+                <legend style="background-color: blue; color: aliceblue; height: 150px;">
+                    <br>
+                    <br>
+                    <h2>Your Name</h2>
+                </legend>
+                <br>
+                <br>
+                <table>
+                    <tr>
+                <td><label for="firstname">First Name</label></td>
+                <td>:</td>
+                <td><input name="firstname" id="firstname" placeholder="Ex Ahmed" required autofocus></td>
+                    </tr>
+                    <tr>
+                <td><label for="secondname">Second Name</label></td>
+                <td>:</td>
+                <td><input name="secondname" id="secondname" placeholder="Ex Bahnasy" required></td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <br>
+            <br>
+                <table>
+                    <tr>
+                        <td><label for="yourphone"><b>Your Phone</b></label></td></b>
+                        <td><b>:</b></td>
+                        <td><input name="yourphone" type="tel" id="yourphone" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email"><b>Email</b></label></td>
+                        <td><b>:</b></td>
+                        <td><input name="email" type="email" id="email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="password"><b>Password</b></label></td>
+                        <td><b>:</b></td>
+                        <td><input name="password" type="password" id="password" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="re-password"><b>Re-Password</b></label></td>
+                        <td><b>:</b></td>
+                        <td><input name="re-password" type="password" id="re-password" required></td>
+                    </tr>
+                    </table>
+            <br>
+            <br>
+            <br>
+            <label for="Gender"></label>
+            <input type="radio" name="Gender" id="Male" value="Male">
+            <label for="Male">Male</label><br>
+            <input type="radio" name="Gender" id="female" value="female">
+            <label for="female">Female</label>
+            <br>
+            <br>
+            <br>
+            <input name="userstudent" checked type="checkbox" value="Student">
+            <label for="">Student</label><br>
+            <input name="usergraducated" type="checkbox" value="Gr Aducated">
+            <label for="">Gr Aducated</label>
+            <br>
+            <br>
+            <br>
+            <label for="Course">Choice Your Course</label>
+            <br>
+            <select name="Select" id="Course">
+            <optgroup label="Html">
+                <option value="1" selected>Basic</option>
+            </optgroup>
+            <optgroup label="CSS">
+                <option value="2">CSS Styling</option>
+                <option value="3">Advanced CSS</option>
+            </optgroup>
+            <optgroup label="JavaScript" disabled>
+                <option value="4">JavaScript Basics</option>
+             <option value="5">JavaScript & DOM</option>
+             <option value="6">Advanced JavaScript</option>
+            </optgroup>
+        </select>
+        <br>
+        <input type="image" src="./submit.png" alt="Submit" width="100" height="50">
+        </fieldset>
+        </form>
+    </body>
+</head>
+</html>

@@ -1,0 +1,180 @@
+<html>
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/Style.css">
+    <title>Weather</title>
+
+
+    <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    
+   
+    
+</head>
+
+ <body cz-shortcut-listen="true">
+
+  <div class="site-content">
+
+    <!-- ===== Header ===== -->
+    <div class="site-header">
+      <div class="container">
+
+        <!-- Branding -->
+        <a class="branding">
+          <img src="./Images/logo@2x.png" alt="Weather Logo" class="logo" width="64" height="38">
+          <div class="logo-type">
+            <h1 class="site-title">Weather</h1>
+            <small class="site-description">tagline goes here</small>
+          </div>
+        </a>
+
+        <!-- Navigation -->
+        <div class="main-navigation">
+						<button type="button" class="menu-toggle"><i class="fa fa-bars"></i></button>
+						<ul class="menu">
+							<li class="menu-item current-menu-item"><a href="">Home</a></li>
+							<li class="menu-item"><a href="">News</a></li>
+							<li class="menu-item"><a href="">Live cameras</a></li>
+							<li class="menu-item"><a href="">Photos</a></li>
+							<li class="menu-item"><a href="">Contact</a></li>
+						</ul> <!-- .menu -->
+					</div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-navigation"><ul class="menu">
+							<li class="menu-item current-menu-item"><a href="">Home</a></li>
+							<li class="menu-item"><a href="">News</a></li>
+							<li class="menu-item"><a href="">Live cameras</a></li>
+							<li class="menu-item"><a href="">Photos</a></li>
+							<li class="menu-item"><a href="">Contact</a></li>
+						</ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Hero Section ===== -->
+    <div class="hero" data-bg-image="images/banner.png" style="background-image: url('images/banner.png');">
+      <div class="container">
+        <form class="find-location">
+          <input type="text" placeholder="Find your location..." id="search">
+          <input type="button" value="Find" id="submit">
+        </form>
+      </div>
+    </div>
+
+    <!-- ===== Forecast Section ===== -->
+    <div class="forecast-table">
+      <div class="container">
+        <div class="forecast-container" id="forecast">
+
+          <!-- Today Forecast -->
+          <div class="today forecast">
+            <div class="forecast-header" id="today">
+              <div class="day">Thursday</div>
+              <div class="date">30 October</div>
+            </div>
+
+            <div class="forecast-content" id="current">
+              <div class="location">Cairo</div>
+
+              <div class="degree">
+                <div class="num">23.3<sup>°</sup>C</div>
+                <div class="forecast-icon">
+                  <img src="./Images/116.png" alt="Cloudy" width="90">
+                </div>
+              </div>
+
+              <div class="custom">Partly cloudy</div>
+
+              <span>
+                <img src="./Images/icon-umberella@2x.png" alt="Rain" width="21" height="21">20%
+              </span>
+              <span>
+                <img src="./Images/icon-wind@2x.png" alt="Wind" width="23" height="21">18km/h
+              </span>
+              <span>
+                <img src="./Images/icon-compass@2x.png" alt="Direction" width="21" height="21">East
+              </span>
+            </div>
+          </div>
+
+          <!-- Friday Forecast -->
+          <div class="forecast">
+            <div class="forecast-header">
+              <div class="day">Friday</div>
+            </div>
+            <div class="forecast-content">
+              <div class="forecast-icon">
+                <img src="./Images/113.png" alt="Sunny" width="48">
+              </div>
+              <div class="degree">31<sup>°</sup>C</div>
+              <small>19.9<sup>°</sup></small>
+              <div class="custom">Sunny</div>
+            </div>
+          </div>
+
+          <!-- Saturday Forecast -->
+          <div class="forecast">
+            <div class="forecast-header">
+              <div class="day">Saturday</div>
+            </div>
+            <div class="forecast-content">
+              <div class="forecast-icon">
+                <img src="./Images/116(1).png" alt="Partly Cloudy" width="48">
+              </div>
+              <div class="degree">31.2<sup>°</sup>C</div>
+              <small>20.2<sup>°</sup></small>
+              <div class="custom">Partly Cloudy</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+
+          <!-- Subscribe Form -->
+          <div class="col-md-8">
+            <form class="subscribe-form">
+              <input type="text" placeholder="Enter your email to subscribe...">
+              <input type="submit" value="Subscribe">
+            </form>
+          </div>
+
+          <!-- Social Links -->
+          <div class="col-md-3 col-md-offset-1">
+            <div class="social-links">
+              <i class="fa-brands fa-facebook-f" style="color: #45b0f2;"></i>
+              <i class="fa-brands fa-twitter" style="color: #45b0f2;"></i>
+              <i class="fa-brands fa-google-plus-g" style="color: #45b0f2;"></i>
+              <i class="fa-brands fa-pinterest" style="color: #45b0f2;"></i>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="colophon">
+          Copyright 2014 Company name. Designed by Themezy. All rights reserved
+        </p>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="./Java Script/main.js"></script>
+</body>
+</html>

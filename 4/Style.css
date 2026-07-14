@@ -1,0 +1,907 @@
+/* Main Styles */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.clr{
+    clear: both;
+}
+
+/* First Page */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  z-index: 1000;
+  transition: top 0.3s;
+  background-color: rgba(45, 45, 45, 0.089);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  font-size: large;
+  font-family:"Roboto Flex", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-size: 24px;
+}
+
+header h2{
+    margin: 0px;
+    color: RGB(255, 48, 91);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0px 10px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+div.First-Page{
+    background-image: url(./Images/hero\ img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    text-align: center;
+    font-family: "Roboto Flex", sans-serif;
+}
+
+div.First-Page div.layer{
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.79);
+    overflow: auto;
+}
+
+div.First-Page div.content{
+    margin-top: 300px;
+}
+
+div.First-Page div.content h3{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+div.First-Page div.content h1{
+    font-size: 70px;
+    font-weight: 700;
+    color: RGB(255, 48, 91);
+    margin-block: 20px;
+}
+
+div.First-Page div.content h4{
+    font-size: 26px;
+    font-weight: 300;
+}
+
+.typing {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.change-word::after {
+  content: "Web Designer";
+  animation: changeText 4s infinite;
+}
+
+@keyframes changeText{
+  0%, 50% 
+  {
+    content: "Web Designer";
+  }
+  51%, 100% 
+  {
+    content: "Web Developer";
+  }
+}
+
+/* Second Page */
+
+.about {
+  background-color: white;
+  padding: 10px;
+  overflow: hidden;
+  font-family: "Roboto Flex", sans-serif;
+}
+
+.about .layer {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-left: 100px;
+}
+
+.img-container {
+  position: relative;
+  display: inline-block;
+  margin-top: 100px;
+  margin-left: 50px;
+  border-radius: 5px;
+}
+
+.img-container::before {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 20px;
+  width: 370px;
+  height: 470px;
+  border: 10px solid #333333e2;
+  z-index: 1;
+  border-radius: 5px;
+  margin: -70px -50px;
+}
+
+.hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  z-index: 2;
+}
+
+.hover img {
+  width: 400px;
+  border-radius: 5px;
+  display: block;
+}
+
+.over {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  transform: translateY(100%);
+  transition: transform 0.4s ease-in-out;
+  border-radius: 5px;
+  z-index: 3;
+}
+
+.hover:hover .over {
+  transform: translateY(0);
+}
+
+.over a img {
+  width: 20px;
+  margin: 10px;
+  transition: transform 0.3s ease;
+}
+
+.over a img:hover {
+  transform: scale(1.2);
+}
+
+div.text{
+    padding-top: 40px;
+    margin: 40px 60px;
+}
+
+div.text h2{
+    color: RGB(51, 51, 51);
+    font-size: 34px;
+    font-weight: 600;
+    margin: 0px 0px 10px 0px;
+}
+
+div.text h2 span{
+    color:RGB(236, 36, 3);
+}
+
+div.text p{
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+div.text p.color{
+    color: RGB(85, 85, 85);
+}
+
+.text1{
+    display: flex;
+    font-size: 16px;
+    font-weight: 400;
+    gap: 100px;
+}
+
+.text1 .column{
+    flex: 1;
+    margin: 0px 0px 30px 0px;
+}
+
+.text1 .column p {
+  white-space: nowrap;
+}
+
+.text1 .column .color{
+    color: RGB(85, 85, 85);
+}
+
+div.Click {
+  align-items: center;
+  justify-content: center;
+}
+
+.button1, .button2 {    
+  background-color: rgb(236, 36, 3);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button1:hover, .button2:hover {
+  background-color: #c62835;
+}
+
+/* Third Page */
+
+.Services{
+    background-color: rgb(247, 243, 243);
+    padding: 80px 0px;
+    margin-top: 100px;
+}
+
+.Title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.Title h2 {
+  font-size: 40px;
+  color: RGB(51, 51, 51);
+  font-weight: 800;
+  position: relative;
+  display: inline-block;
+  font-family: "Roboto Flex", sans-serif;
+  margin-bottom: 10px;
+}
+
+.Title .lines1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.Title .lines1 .long1 {
+  width: 170px;
+  height: 1px;
+  background: RGB(255, 48, 91);
+  border-radius: 2px;
+}
+
+.Title .lines1 .short1 {
+  width: 70px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+  border-radius: 2px;
+}
+
+.Items {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: flex-start;
+  margin-top: 30px;
+}
+
+.Items p {
+  margin: 15px 0;
+  line-height: 1.6;
+  margin: 20px;
+}
+
+.Items div {
+  min-height: 250px;
+  flex: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.service-box {
+  text-align: center;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+}
+
+.service-box img {
+  width: 30px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  margin-top: 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Items div h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: "Roboto Flex", sans-serif;
+  text-align: center;
+  white-space: nowrap;
+  color: RGB(51, 51, 51);
+}
+
+.Items div p {
+  font-size: 16px;
+  font-weight: 400;
+  color: RGB(85, 85, 85);
+  line-height: 1.6;
+  text-align: center;
+  font-family: "Roboto Flex", sans-serif;
+}
+
+.Items div:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Fourth Page */
+
+.Portfolio{
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    margin-top: 100px;
+    color: RGB(51, 51, 51);
+}
+
+.Title1 {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.Title1 h2 {
+  font-size: 40px;
+  color: RGB(51, 51, 51);
+  margin-bottom: 20px;
+}
+
+.Title1 .lines {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.Title1 .lines .long {
+  width: 170px;
+  height: 1.5px;
+  background: RGB(255, 48, 91);
+}
+
+.Title1 .lines .short {
+  width: 70px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+}
+
+.Portfolio div a {
+  text-decoration: none;
+  color:RGB(51, 51, 51);
+  font-family: "Roboto Flex", sans-serif;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: color 0.3s;
+  font-weight: 400;
+}
+
+.Portfolio div a:hover {
+  color: RGB(255, 48, 91);
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.row img {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+.img-box {
+  position: relative;
+  width: 350px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.img-box img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.img-box .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.img-box:hover .overlay {
+  opacity: 1;
+}
+
+/* Fifth Page */
+
+.info {
+  background-color:rgb(247, 243, 243);
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 50px 0;
+}
+
+.box {
+  width: 200px;
+  margin: 100px auto;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.box-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.box img {
+  width: 30px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.box h3 {
+  font-size: 26px;
+  font-weight: 800;
+  font-family: "Roboto Flex", sans-serif;
+  color: RGB(51, 51, 51);
+  margin: 0;
+}
+
+.box h5 {
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 16px;
+  color: RGB(85, 85, 85);
+  font-weight: 600;
+  margin: 5px 0 0;
+}
+
+.box h3, 
+.box h5 {
+  line-height: 1.2;
+}
+
+/* Sixth Page */
+
+.testimonials {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.section-title3 {
+  font-size: 40px;
+  font-weight: 800;
+  color: RGB(51, 51, 51);
+  font-family: "Roboto Flex", sans-serif;
+  margin-top: 15px;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.Title3 {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 10px;
+  position: relative;
+}
+
+.Title3 h2 {
+  font-size: 40px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  color: RGB(51, 51, 51);
+  margin-bottom: 20px;
+}
+
+.Title3 .lines3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.Title3 .lines3 .long3 {
+  width: 170px;
+  height: 1.5px;
+  background: RGB(255, 48, 91);
+}
+
+.Title3 .lines3 .short3 {
+  width: 70px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+}
+
+.section-title3::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background-color: RGB(255, 48, 91);
+  display: block;
+  margin: 10px auto 0;
+}
+
+.testimonial-box {
+  position: relative;
+  background-color: #f1f1f1;
+  max-width: 700px;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 40px 20px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.testimonial-left {
+  position: absolute;
+  top: 0;
+  left:0px;
+  width: 120px;
+  height: 100%;
+  background: RGB(255, 48, 91);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.testimonial-content {
+  margin-left: 120px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.client-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 50px;
+  border: 5px solid #fff;
+}
+
+.testimonial-content h3 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 26px;
+  font-family: "Roboto Flex", sans-serif;
+  color: RGB(51, 51, 51);
+}
+
+.location {
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: RGB(119, 119, 119);
+  font-family: "Roboto Flex", sans-serif;
+  margin-bottom: 20px;
+}
+
+.feedback {
+  font-style: italic;
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: RGB(85, 85, 85);
+  line-height: 1.6;
+}
+
+.stars {
+  margin: 0;
+  color: RGB(241, 195, 13);
+  font-size: 16px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+
+/* Seventh Page */
+
+.blog {
+  background-color: rgb(247, 243, 243);
+  padding-top: 10px;
+}
+
+.blog-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.blog-card {
+  width: 300px;
+  height: auto;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+  margin-bottom: 100px;
+}
+
+.blog-card img,
+.blog-card iframe {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border: none;
+}
+
+.blog-card img {
+  margin: 0;
+  padding: 0;
+}
+
+.blog-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.blog-date {
+  color: RGB(85, 85, 85);
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 10px 0 8px;}
+
+.blog-title {
+  font-size: 24px;
+  font-weight: 600;
+  font-family: "Roboto Flex", sans-serif;
+  margin: 0 ;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.blog-desc {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Roboto Flex", sans-serif;
+  color: RGB(85, 85, 85);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.read-more {
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 400;
+  font-family: "Roboto Flex", sans-serif;
+  margin-top: 5px;
+  transition: color 0.3s ease;
+}
+
+.blog-title:hover,
+.read-more:hover {
+  color: RGB(255, 48, 91);
+  cursor: pointer;
+}
+
+.Title4 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.Title4 h2 {
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  color: RGB(51, 51, 51);
+  margin-bottom: 20px;
+}
+
+.lines4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.lines4 .long4 {
+  width: 170px;
+  height: 1.3px;
+  background: RGB(255, 48, 91);
+}
+
+.lines4 .short4 {
+  width: 70px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+}
+
+/* Eighth Page */
+
+.contact {
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.Title5 h2 {
+  font-size: 40px;
+  font-weight: 800;
+  font-family: "Roboto Flex", sans-serif;
+  color: RGB(51, 51, 51);
+  margin-bottom: 20px;
+}
+
+.lines5 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 40px;
+}
+
+.lines5 .long5 {
+  width: 170px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+}
+
+.lines5 .short5 {
+  width: 70px;
+  height: 0.5px;
+  background: RGB(255, 48, 91);
+}
+
+.contact-form {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: "Roboto", sans-serif;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  height: 150px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.contact-form button {
+  background: RGB(255, 48, 91);
+  font-family: "Roboto Flex", sans-serif;
+  color: RGB(255, 255, 255);
+  border: none;
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  display: inline-block;
+  margin-left: 0;
+  margin-bottom: 100px;
+}
+
+.contact-form button:hover {
+  background:RGB(236, 36, 3);
+}
+
+/* Footer Page */
+
+.footer {
+  background-color: RGB(51, 51, 51);
+  padding: 30px 20px;
+  text-align: center;
+  color: white;
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.footer-social {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 50px;
+}
+
+.footer-social a img {
+  width: 15px;
+  margin: 0 10px;
+  transition: filter 0.3s ease;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+
+.footer span {
+  color:RGB(255, 48, 91);
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Roboto Flex", sans-serif;
+}
